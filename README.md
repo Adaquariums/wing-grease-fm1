@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Adaquariums/wing-grease-fm1/releases/download/v0.2.0-rc1/Wing-Grease-02-Demo.wav"><strong>▶ Listen to the demo</strong></a> &nbsp; / &nbsp;
-  <a href="https://github.com/Adaquariums/wing-grease-fm1/releases/tag/v0.2.0-rc1"><strong>Get RC1</strong></a> &nbsp; / &nbsp;
+  <a href="#get-out-of-the-yard"><strong>Play guide</strong></a> &nbsp; / &nbsp;
+  <a href="HARDWARE.md"><strong>Hardware checklist</strong></a> &nbsp; / &nbsp;
   <a href="CONTROLS.md">Knob map</a> &nbsp; / &nbsp;
   <a href="#demo-index">Preset guide</a>
 </p>
@@ -51,11 +51,11 @@ WING GREASE turns the FM-1 into a gutter-punk riff machine. Run three modeled st
 
 **TONE** &nbsp; Press EDIT twice from HOME. K1 picks dub bass, bells, acid, organ, electric piano or ring modulation. K2 blends the voice with the strings. K3 changes its character. K4 sends it to chorus.
 
-## Take it for a spin
+## Build RC1
 
-[**Download the full kit**](https://github.com/Adaquariums/wing-grease-fm1/releases/download/v0.2.0-rc1/Wing-Grease-02-rc1-Kit.zip) and extract it. Open **START-HERE.html** locally to jump between sounds and inspect every knob setting. You can do that without connecting an FM-1.
+**Source preview.** Firmware and audio downloads are pending. The simulator screenshots and GIF above show the performance interface. To compile RC1 from the included headers, follow [the build notes](BUILD-AND-TEST.txt). The preset guide below includes the time offsets for the forthcoming demo.
 
-[Individual firmware and release notes](https://github.com/Adaquariums/wing-grease-fm1/releases/tag/v0.2.0-rc1) · [Controls](CONTROLS.md) · [Build and test notes](BUILD-AND-TEST.txt) · [Report a hardware test](https://github.com/Adaquariums/wing-grease-fm1/issues/new)
+[Controls](CONTROLS.md) · [Build notes](BUILD-AND-TEST.txt) · [Report a hardware test](https://github.com/Adaquariums/wing-grease-fm1/issues/new)
 
 ## Demo index
 
