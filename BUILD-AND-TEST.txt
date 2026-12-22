@@ -1,0 +1,61 @@
+WING GREASE 02 RC1   /   experimental firmware for the M-VAVE FM-1
+Open START-HERE.html in a browser for controls, installation and recovery.
+This is a separate instrument built on Felucca's FM-1 platform.
+The original Felucca UI, synth presets, and sequencing workflow are replaced.
+
+SOURCE  /  GPL-3.0-only
+Felucca 1.6.1 by Leo Kuroshita, Hugelton Instruments
+https://github.com/hugelton/Felucca
+a53ecf428c29c780108fd70a31b71a32a6b5c313
+Engines submodule c46e0086f69bdc26df1cd144dca9e683cc4531dd
+See LICENSE, LICENSING.md, LICENSES and ATTRIBUTION.txt.
+
+Modified December 2026 for WING GREASE. The headers yard.h, dash.h
+and runner.h contain the synth, sequencer, controls and LCD animation. Changes
+to fx.c, seq.c, ui_draw.c and ui_input.c connect them to the audio path,
+USB MIDI event queue, buttons and LEDs. RC1 changes the app and loader IDs and package marker. The app checks
+both Puya and UC flash IDs. The upstream loader has no ID allowlist.
+The synth, controls and sprites are unchanged from 02. The main performance screen replaces the stock pages.
+
+BUILD  /  Linux x86-64
+The firmware directory contains the modified source and loader. build/gen
+contains all seven headers from this build, including fonts and tables.
+For a rebuild from those headers, use Python 3, the JieLi Linux pi32v2
+toolchain (20260730.1 used here) and the AC79 SDK checked out at tag
+AC79NN_SDK_V1.2.1_2023-12-13. See BUILDING.md for SDK setup, then
+run python3 rebuild.py in this folder. Set JIELI_TOOLCHAIN and AC79_SDK
+to their directories if outside the defaults shown in rebuild.py.
+Output goes to build/Wing-Grease-02-rc1.fwsc. No hardware is accessed.
+The unmodified upstream build.sh expects the original sample and font
+sources. To regenerate these too, run bash overlay/build.sh from Linux
+with git, curl, xz, Python 3, Pillow with RAQM, fonttools and fribidi.
+This retrieves the original source and dependencies, including installing
+the vendor compiler under ~/.jieli if absent. It applies the overlay to
+a clean checkout. New edits to firmware/src are not copied to the overlay.
+
+ART  /  The LCD renderer uses the packed sprites in runner.h.
+Run node overlay/art.js to regenerate overlay/runner.h, then copy it to
+firmware/src before rebuilding. The build needs no external image files.
+
+CHECKS  /  December 2026
+The hardware compiler built a 460860-byte app and 6938-byte update loader.
+RAM used 67880 / 73728 bytes. Pool used 291624 / 368640 bytes.
+The upstream build checks passed. Two builds with the bundled headers
+produced identical firmware. Regenerating fonts on a different host can
+change the bytes. Use rebuild.py to reproduce the package. The offline installer
+parser accepted the transferred 610094-byte FM-1_67492102 package with the
+loader marker check enabled. Verify the identity and the file hash together. Check the full file hash in START-HERE.html.
+
+The original 02 Windows simulator rendered 896 sixteenth steps across 18 patches,
+including breaks and transport stop. The demo's raw
+16-bit peak was 19026. The stereo WAV has a fixed gain adjustment and a
+short fade. Additional checks exercised all ten pages, both
+ends of the 40 controls, SELECT, ALGORITHM, PRESETS, octave controls,
+all 27 keys, chromatic low octave, all 18 RAM slots and resets, channel 1
+MIDI note on/off, CC 20, and MIDI start/stop. Screens are snapshots
+of simulated LCD output. The simulator substitutes hardware I/O and
+does not run the device's bootloader.
+
+No physical device was flashed. USB transfer, hardware timing, real-time
+CPU margin, LEDs, screen, speaker and audio output require an FM-1 test.
+No firmware is guaranteed safe for existing projects. Back up first.

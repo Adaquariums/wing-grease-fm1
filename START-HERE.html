@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WING GREASE • FM-1 road book</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171219;color:#fff0c6;font:16px/1.5 system-ui,sans-serif}
+main{max-width:910px;margin:auto;padding:26px}header{border-top:8px solid #ff5128;border-bottom:2px solid #fb3;display:flex;align-items:center;gap:30px;padding:25px 0}
+img{width:240px;max-width:100%;image-rendering:pixelated;box-shadow:6px 6px #ff5128}
+h1,h2,b,th{font-family:Impact,"Arial Black",sans-serif;text-transform:uppercase;font-weight:normal;letter-spacing:.035em}
+h1{font-size:clamp(3rem,8vw,6.4rem);line-height:.9;transform:skew(-8deg);color:#ffca29;margin:14px 0}
+h2{font-size:2rem;line-height:1.1;margin:35px 0 12px;color:#ffca29}
+b,a,strong{color:#99ed83}header p{max-width:395px;margin-bottom:0}small,code{font:14px/1.55 Consolas,monospace;overflow-wrap:anywhere}small{color:#99ed83}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid #58323a}
+th{color:#ffca29;white-space:nowrap}thead{background:#341f2a}aside{border-left:5px solid #ff5128;padding:10px 17px;background:#2c2027}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#100c11;color:#99ed83;padding:16px}
+section{overflow:auto}footer{margin:36px 0 10px;border-top:2px solid #ff5128;padding-top:16px;font-size:14px}a{overflow-wrap:anywhere}
+@media(max-width:640px){header{display:block}img{margin-top:20px}main{padding:15px}th,td{padding:7px 5px;font-size:14px}}
+@media print{body,small,h1,h2,th,b,strong,a,code{color:black}aside,pre,thead{background:#fff}header{break-inside:avoid}tr{break-inside:avoid}}
+
+button{background:#ffe7ad;color:#21121a;border:0;border-radius:3px;cursor:pointer;font:bold 14px monospace;padding:8px;white-space:nowrap}
+button:hover,button:focus-visible,tr[data-on] button{background:#82ecc3}tr[data-on]{background:#492433}
+#desk{padding:15px;background:#2c2027;margin-bottom:16px}audio{width:100%;height:40px;margin:12px 0}
+#desk img{float:left;margin:0 25px 14px 0}#desk h2{margin:0 0 5px}#desk p{margin-top:6px}
+#desk:after{content:"";display:block;clear:both}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:4px}
+#grid div{font:13px/1.4 Consolas,monospace;background:#171219;padding:7px}#grid span{float:right;color:#ffca29}
+#grid b{display:block;margin-bottom:3px} summary{cursor:pointer;color:#95eeae;margin-bottom:8px}
+@media(max-width:650px){#desk img{float:none;display:block;margin:0 auto 15px}}
+@media print{#desk{display:none}}
+</style>
+<main>
+<header><div><small>M-VAVE FM-1 / 02 RC1 / HARDWARE UNTESTED</small><h1>Wing<br>Grease</h1>
+<p>Your stepdad padlocked the junkyard. You're a fried wing in a pair of stolen track shoes. Every time the drums break, slip through another fence. Four breaks to the city limits.</p></div><img src="Wing-Grease-02.gif" alt="The wing sprints through the yard, flinging grease from his elbows."></header>
+<h2>01 / Make a run for it</h2>
+<p>Start low on MASTER. Press <b>PLAY</b> for Fence Hop at 168 BPM. Turn up <b>GREASE</b> until the amp tears, then use <b>PALM</b> to shorten the chugs. Hit a key to move the riff. Hold <b>REC</b> through the last beat and release just before the downbeat. The guitar drops out, the drummer rolls and a crash marks the return.</p>
+<p>The wing sprints while you hold REC. Each REC release during playback moves the exit sign one stop. Go from Dad’s Yard through 8 Mile, I-75, Exit 69 and FREE! The next break loops the route. The sign follows your playing. There’s no scoring or timing penalty.</p>
+<aside><strong>Before installing</strong> &nbsp; This build is for the M-VAVE FM-1 only. It replaces your current firmware. Back up projects, patches and samples first. Have the official recovery package and compatible updater ready. Hardware operation has not been tested. Installation details are below.</aside>
+<h2>02 / Hands on the panel</h2>
+<p><b>SELECT</b> changes tempo from 55 to 245 BPM. <b>ALGORITHM</b> scrolls the ten pages. For TONE, press EDIT twice from HOME, or scroll one page past GLO. <b>PRESETS</b> loads one of 18 patches and leaves the tempo alone. <b>OCT− / OCT+</b> shift the keyboard. MASTER controls level.</p>
+<p><b>Stopped</b> &nbsp; Play the keys as a monophonic three-string instrument. <b>Running</b> &nbsp; A key sets the riff or arpeggio root and sticks after release. The numbered keys run from 1 to 27, with key 1 at MIDI 36 in octave 0. The strip shows the riff attacks and current step. ARP replaces the attack pattern while active.</p>
+<section><table><thead><tr><th>Page</th><th>K1</th><th>K2</th><th>K3</th><th>K4</th></tr></thead><tbody>
+<tr><th>HOME</th><td>Grease<br>Amp drive</td><td>Palm<br>String damping</td><td>Rust<br>Metal squeal</td><td>Band<br>Drum level</td></tr>
+<tr><th>EDIT</th><td>Chord<br>Second string</td><td>Twin<br>Detuning</td><td>Pick<br>Attack edge</td><td>Cab<br>Brightness</td></tr>
+<tr><th>ENV</th><td>Rise<br>Attack time</td><td>Ring<br>Decay time</td><td>Sag<br>Kick ducking</td><td>Sub<br>Low octave</td></tr>
+<tr><th>LFO</th><td>Rate<br>Speed</td><td>Bend<br>Vibrato</td><td>Chop<br>Tremolo</td><td>Hiss<br>Amp noise</td></tr>
+<tr><th>FX</th><td>Bits<br>Lo-fi steps</td><td>Echo<br>Delay send</td><td>Room<br>Reverb send</td><td>Wide<br>Stereo spread</td></tr>
+<tr><th>SEQ</th><td>Beat<br>Drum pattern</td><td>Swing<br>Offbeat delay</td><td>Fill<br>Ghost hits &amp; turns</td><td>Len<br>3–16 steps</td></tr>
+<tr><th>ARP</th><td>Mode<br>Off, up, down, zigzag, random</td><td>Div<br>1–4 sixteenths</td><td>Span<br>1–3 octaves</td><td>Gate<br>Riff &amp; arp length</td></tr>
+<tr><th>SCL</th><td>Key<br>Root key</td><td>Scale<br>Pitch map</td><td>Oct<br>−1 to +2</td><td>Riff<br>Pitch pattern</td></tr>
+<tr><th>TONE</th><td>Voice<br>Layer type</td><td>Mix<br>String to layer</td><td>Color<br>Voice character</td><td>Cho<br>Chorus send</td></tr>
+<tr><th>GLO</th><td>Kick<br>Kick level</td><td>Snare<br>Snare level</td><td>Hats<br>Sheet metal</td><td>Iron<br>Chain &amp; crash</td></tr>
+</tbody></table></section>
+<aside><b>Try it on 14 / Night Shift</b> &nbsp; Set SELECT to 83 BPM. From HOME tap EDIT twice. Start with K2 at zero to hear the strings. Raise it to 86 for electric piano, then turn K3 to sharpen the hammer attack. Push K4 for more movement. Leave K2 up when changing K1 so you can hear each voice.</aside>
+<p><b>Color</b> adds grit to DUB bass, metallic overtones to BELL, bite to the ACID sweep, upper drawbars to KEYS organ, attack to TINE piano or sidebands to RING. The sub and stereo width controls work independently of the blend.</p>
+<p><b>ARP</b> uses the RIFF number to choose intervals. Riffs 1, 5, 9, 13 and 17 play minor sevenths. 2, 6, 10, 14 and 18 play major triads plus the octave. 3, 7, 11 and 15 play half-diminished sevenths. 4, 8, 12 and 16 play the root, fourth, flat fifth and fifth. Set MODE to OFF to hear the written riff again.</p>
+<p><b>Chord</b> selects unison, fifth, octave, tritone, minor second or fourth against the root. The third string doubles the octave. <b>Scale</b> maps the played root to chromatic, natural minor, a punk scale with a flat second and flat fifth, blues or whole tone, all relative to C. The chord strings keep their intervals. Very high arpeggios top out at MIDI 88.</p>
+
+<p><b>SAVE</b> stores all 40 values in the current preset slot in RAM. Changing presets discards unsaved edits. Hold HOME and tap SAVE to restore that slot’s factory settings. Power-off clears every edit and saved slot. REC is a live break control and does not record.</p>
+<h2>03 / Eighteen ways out</h2>
+<p>The ten new patches play first, four bars each. The original eight follow for two bars each. Select a time below to hear that patch, then let the tape run. On the FM-1, dial the listed BPM separately. The simulator screens were captured at 125 BPM to compare the art at a fixed speed.</p>
+<div id="desk"><img id="shot" src="screens/p9.png" alt="Simulator display"><small id="count">09 / 18</small><h2 id="name">Curb Stomp</h2><p id="tip"></p>
+<audio id="tape" controls preload="metadata" src="Wing-Grease-02-Demo.wav"></audio>
+<details><summary>All 40 factory settings</summary><div id="grid"></div></details></div>
+<section><table><thead><tr><th>Play</th><th>Preset</th><th>BPM</th><th>Try this</th></tr></thead><tr id="r9"><td><button data-index="0" aria-label="Play CURB STOMP">&#9654; 0:00.0</button></td><th>9 Curb Stomp</th><td>147</td><td>Half-time mosh. Cut BAND for a bar and drop the kick back in.</td></tr>
+<tr id="r10"><td><button data-index="1" aria-label="Play HOT HONEY">&#9654; 0:06.6</button></td><th>10 Hot Honey</th><td>132</td><td>Tremolo organ. Bring COLOR up, then push CHOP.</td></tr>
+<tr id="r11"><td><button data-index="2" aria-label="Play GUTTER DUB">&#9654; 0:14.0</button></td><th>11 Gutter Dub</th><td>92</td><td>Tape bass and rim hits. Cut ECHO to hear how much space the rests leave.</td></tr>
+<tr id="r12"><td><button data-index="3" aria-label="Play ZAP TRAP">&#9654; 0:24.6</button></td><th>12 Zap Trap</th><td>154</td><td>Glass mallets. Brighten COLOR and try a two-octave zigzag arp.</td></tr>
+<tr id="r13"><td><button data-index="4" aria-label="Play BONE SAW">&#9654; 0:30.9</button></td><th>13 Bone Saw</th><td>139</td><td>Acid pulse. Sweep COLOR, then shorten GATE.</td></tr>
+<tr id="r14"><td><button data-index="5" aria-label="Play NIGHT SHIFT">&#9654; 0:38.0</button></td><th>14 Night Shift</th><td>83</td><td>Slow electric piano. Pull back CHO to put the hammer up front.</td></tr>
+<tr id="r15"><td><button data-index="6" aria-label="Play GRILL MARK">&#9654; 0:49.6</button></td><th>15 Grill Mark</th><td>166</td><td>Industrial clang. Crank MIX and fade the strings back in.</td></tr>
+<tr id="r16"><td><button data-index="7" aria-label="Play TRASH SURF">&#9654; 0:55.5</button></td><th>16 Trash Surf</th><td>178</td><td>Fast surf tremolo. Try extra ROOM and a little BEND.</td></tr>
+<tr id="r17"><td><button data-index="8" aria-label="Play PIT STOP">&#9654; 1:01.1</button></td><th>17 Pit Stop</th><td>128</td><td>Broken electro. Try a 13-step loop over the syncopated kick.</td></tr>
+<tr id="r18"><td><button data-index="9" aria-label="Play FRYER FIRE">&#9654; 1:08.7</button></td><th>18 Fryer Fire</th><td>207</td><td>Hardcore organ and strings. Hold REC into the final bar.</td></tr>
+<tr id="r1"><td><button data-index="10" aria-label="Play FENCE HOP">&#9654; 1:13.4</button></td><th>1 Fence Hop</th><td>168</td><td>Move from key 5 to 10 and back. Hit REC going into bar four.</td></tr>
+<tr id="r2"><td><button data-index="11" aria-label="Play STEPDAD">&#9654; 1:16.4</button></td><th>2 Stepdad</th><td>198</td><td>Choke the bursts with PALM. Drop BAND to hear the pick.</td></tr>
+<tr id="r3"><td><button data-index="12" aria-label="Play FRY OIL">&#9654; 1:18.9</button></td><th>3 Fry Oil</th><td>124</td><td>Push SWING up to 35 and let the metal ring.</td></tr>
+<tr id="r4"><td><button data-index="13" aria-label="Play LAST BUS">&#9654; 1:22.9</button></td><th>4 Last Bus</th><td>184</td><td>Try a 15-step loop to displace the downbeat.</td></tr>
+<tr id="r5"><td><button data-index="14" aria-label="Play AXLE ROT">&#9654; 1:25.6</button></td><th>5 Axle Rot</th><td>87</td><td>Switch the minor second to a tritone and crank SAG.</td></tr>
+<tr id="r6"><td><button data-index="15" aria-label="Play TIN TEETH">&#9654; 1:31.3</button></td><th>6 Tin Teeth</th><td>135</td><td>Change ZIG to RND. Set DIV to 3 for a rolling pulse.</td></tr>
+<tr id="r7"><td><button data-index="16" aria-label="Play DOG BITE">&#9654; 1:35.0</button></td><th>7 Dog Bite</th><td>222</td><td>Blast beats. Turn SNARE down first if it gets crowded.</td></tr>
+<tr id="r8"><td><button data-index="17" aria-label="Play CITY LIMIT">&#9654; 1:37.2</button></td><th>8 City Limit</th><td>160</td><td>Pull GREASE back and open up ROOM on the last bar.</td></tr>
+</table></section>
+<script>
+const presets=[[9, "CURB STOMP", 147, 0.0, "Half-time mosh. Cut BAND for a bar and drop the kick back in.", ["87", "72", "14", "86", "5TH", "27", "98", "52", "0", "46", "57", "92", "28", "3", "0", "7", "0", "5", "11", "70", "9", "4", "36", "16", "OFF", "1", "1", "81", "3", "RAW", "0", "9", "97", "88", "54", "18", "DUB", "32", "67", "0"]], [10, "HOT HONEY", 132, 6.646712018140589, "Tremolo organ. Bring COLOR up, then push CHOP.", ["39", "27", "5", "73", "4TH", "44", "53", "70", "4", "82", "22", "54", "38", "8", "31", "5", "0", "15", "20", "85", "10", "24", "21", "16", "OFF", "2", "1", "89", "8", "RAW", "0", "10", "86", "82", "67", "45", "KEYS", "80", "61", "21"]], [11, "GUTTER DUB", 92, 14.035736961451247, "Tape bass and rim hits. Cut ECHO to hear how much space the rests leave.", ["34", "47", "0", "83", "UNI", "19", "46", "32", "4", "90", "49", "40", "24", "8", "0", "0", "0", "70", "31", "69", "11", "19", "17", "16", "OFF", "2", "1", "80", "8", "RAW", "-1", "11", "96", "79", "67", "51", "DUB", "79", "38", "9"]], [12, "ZAP TRAP", 154, 24.58702947845805, "Glass mallets. Brighten COLOR and try a two-octave zigzag arp.", ["18", "33", "10", "81", "8VA", "25", "69", "60", "1", "71", "38", "29", "22", "3", "0", "0", "0", "40", "45", "70", "12", "7", "38", "16", "OFF", "2", "1", "79", "5", "RAW", "+1", "12", "100", "78", "64", "36", "BELL", "91", "30", "23"]], [13, "BONE SAW", 139, 30.936961451247164, "Acid pulse. Sweep COLOR, then shorten GATE.", ["55", "69", "14", "77", "UNI", "41", "94", "72", "1", "51", "65", "68", "53", "4", "5", "8", "7", "21", "9", "68", "13", "7", "24", "16", "OFF", "1", "1", "74", "9", "PUNK", "0", "13", "94", "75", "70", "40", "ACID", "78", "61", "9"]], [14, "NIGHT SHIFT", 83, 37.95954648526077, "Slow electric piano. Pull back CHO to put the hammer up front.", ["21", "17", "2", "52", "5TH", "53", "48", "48", "12", "99", "9", "47", "21", "16", "11", "0", "0", "52", "71", "90", "14", "20", "13", "16", "OFF", "3", "2", "97", "10", "RAW", "0", "14", "93", "63", "47", "23", "TINE", "86", "24", "35"]], [15, "GRILL MARK", 166, 49.64208616780046, "Industrial clang. Crank MIX and fade the strings back in.", ["84", "78", "59", "84", "TRI", "64", "100", "58", "0", "37", "41", "73", "70", "4", "14", "23", "47", "8", "19", "79", "15", "0", "57", "16", "OFF", "1", "1", "61", "2", "RAW", "0", "15", "91", "83", "63", "88", "RING", "46", "83", "4"]], [16, "TRASH SURF", 178, 55.54140589569161, "Fast surf tremolo. Try extra ROOM and a little BEND.", ["48", "32", "13", "77", "5TH", "35", "97", "78", "1", "76", "19", "52", "58", "18", "26", "11", "0", "29", "54", "97", "16", "0", "39", "16", "OFF", "1", "1", "86", "5", "RAW", "+1", "16", "85", "90", "65", "53", "TINE", "29", "72", "22"]], [17, "PIT STOP", 128, 61.05106575963719, "Broken electro. Try a 13-step loop over the syncopated kick.", ["30", "54", "15", "84", "UNI", "26", "71", "58", "2", "72", "74", "76", "39", "7", "16", "0", "12", "34", "22", "82", "17", "23", "43", "16", "OFF", "2", "1", "69", "6", "RAW", "0", "17", "94", "84", "72", "75", "RING", "74", "40", "14"]], [18, "FRYER FIRE", 207, 68.66721088435374, "Hardcore organ and strings. Hold REC into the final bar.", ["94", "51", "28", "90", "5TH", "57", "91", "65", "1", "69", "49", "58", "35", "8", "6", "14", "0", "10", "18", "90", "18", "0", "52", "16", "OFF", "1", "1", "85", "5", "RAW", "0", "18", "92", "82", "60", "49", "KEYS", "25", "71", "8"]], [1, "FENCE HOP", 168, 73.42149659863945, "Move from key 5 to 10 and back. Hit REC going into bar four.", ["64", "58", "18", "83", "5TH", "34", "77", "61", "2", "67", "38", "62", "33", "7", "0", "11", "0", "6", "15", "81", "1", "3", "25", "16", "OFF", "2", "1", "78", "5", "RAW", "0", "1", "88", "83", "67", "39", "DUB", "0", "44", "0"]], [2, "STEPDAD", 198, 76.39510204081633, "Choke the bursts with PALM. Drop BAND to hear the pick.", ["89", "88", "10", "87", "5TH", "19", "94", "42", "0", "32", "69", "84", "41", "0", "0", "8", "3", "0", "6", "59", "2", "0", "52", "16", "OFF", "1", "1", "67", "3", "PUNK", "0", "2", "97", "87", "58", "25", "DUB", "7", "28", "0"]], [3, "FRY OIL", 124, 78.93551020408164, "Push SWING up to 35 and let the metal ring.", ["42", "18", "41", "77", "8VA", "53", "61", "71", "5", "83", "20", "45", "39", "20", "9", "28", "19", "31", "38", "94", "3", "21", "40", "16", "OFF", "2", "1", "88", "8", "MIN", "0", "3", "84", "78", "69", "79", "BELL", "18", "44", "15"]], [4, "LAST BUS", 184, 82.92281179138322, "Try a 15-step loop to displace the downbeat.", ["78", "65", "26", "89", "5TH", "62", "87", "64", "0", "48", "44", "75", "51", "7", "0", "23", "7", "0", "11", "80", "4", "0", "66", "16", "OFF", "2", "1", "73", "6", "RAW", "0", "4", "90", "86", "71", "41", "TINE", "10", "69", "3"]], [5, "AXLE ROT", 87, 85.64825396825397, "Switch the minor second to a tritone and crank SAG.", ["96", "15", "51", "79", "2ND", "75", "78", "33", "6", "98", "78", "90", "16", "32", "4", "23", "22", "14", "32", "99", "5", "8", "15", "16", "OFF", "2", "1", "97", "1", "PUNK", "0", "5", "99", "94", "45", "68", "DUB", "17", "72", "8"]], [6, "TIN TEETH", 135, 91.28199546485261, "Change ZIG to RND. Set DIV to 3 for a rolling pulse.", ["57", "46", "65", "74", "UNI", "41", "72", "58", "3", "58", "17", "57", "57", "14", "49", "12", "43", "40", "27", "80", "6", "13", "52", "16", "ZIG", "1", "2", "64", "5", "BLUE", "0", "6", "86", "74", "65", "95", "BELL", "13", "51", "9"]], [7, "DOG BITE", 222, 94.9536507936508, "Blast beats. Turn SNARE down first if it gets crowded.", ["83", "71", "37", "91", "TRI", "22", "100", "80", "0", "37", "53", "60", "65", "4", "24", "32", "14", "3", "14", "64", "7", "0", "64", "16", "OFF", "1", "1", "58", "4", "PUNK", "0", "7", "84", "92", "74", "60", "ACID", "9", "57", "0"]], [8, "CITY LIMIT", 160, 97.23210884353742, "Pull GREASE back and open up ROOM on the last bar.", ["53", "28", "19", "81", "4TH", "63", "54", "66", "9", "90", "27", "79", "27", "19", "12", "7", "0", "26", "31", "95", "8", "5", "29", "16", "OFF", "2", "2", "93", "10", "MIN", "0", "8", "86", "83", "55", "30", "KEYS", "16", "57", "18"]]],labels=["GREASE", "PALM", "RUST", "BAND", "CHORD", "TWIN", "PICK", "CAB", "RISE", "RING", "SAG", "SUB", "RATE", "BEND", "CHOP", "HISS", "BITS", "ECHO", "ROOM", "WIDE", "BEAT", "SWING", "FILL", "LEN", "MODE", "DIV", "SPAN", "GATE", "KEY", "SCALE", "OCT", "RIFF", "KICK", "SNARE", "HATS", "IRON", "VOICE", "MIX", "COLOR", "CHO"],pages=["HOME", "EDIT", "ENV", "LFO", "FX", "SEQ", "ARP", "SCL", "GLO", "TONE"];
+const el=id=>document.getElementById(id),player=el("tape");
+let last=-1;
+function show(j){
+ if(j===last)return;
+ const [id,name,bpm,t,tip,v]=presets[j];
+ if(last>=0)el('r'+presets[last][0]).removeAttribute('data-on');
+ last=j;el('r'+id).setAttribute('data-on','');
+ el('count').textContent='P'+id+' / '+bpm+' BPM  •  '+v[36]+' '+v[37]+'%';
+ el('name').textContent=name;el('tip').textContent=tip;el('shot').src='screens/p'+id+'.png';
+ el('grid').innerHTML=pages.map((p,k)=>'<div><b>'+p+'</b>'+v.slice(k*4,k*4+4).map((x,i)=>'<span>'+x+'</span>'+labels[k*4+i]+'<br>').join('')+'</div>').join('');
+}
+show(0);
+player.ontimeupdate=()=>{let j=0;while(j+1<presets.length&&player.currentTime>=presets[j+1][3])j++;show(j)};
+document.querySelectorAll('[data-index]').forEach(b=>b.onclick=()=>{
+ const j=Number(b.dataset.index);show(j);player.currentTime=presets[j][3];player.play().catch(()=>{el("tip").textContent="Press play on the audio player. Keep the WAV next to this guide."});
+ el('desk').scrollIntoView({block:'nearest'});
+});
+</script>
+<h2>04 / Ableton &amp; USB MIDI</h2>
+<p>Send MIDI notes on channel 1. With transport stopped, a held note plays directly. During playback it overrides the panel root until release. Notes use velocity and last-note priority. CC 20–23 control GREASE, PALM, RUST and BAND on every page. CC 123 releases the MIDI note. MIDI Start, Continue and Stop control playback. Tempo is internal, so match BPM manually. There is no MIDI clock sync, per-step editor or project recorder in this build.</p>
+<h2>05 / Installation &amp; recovery</h2>
+<p>Read the <a href="https://github.com/hugelton/Felucca/wiki/Installation">FM-1 installation notes</a> and <a href="https://github.com/hugelton/Felucca/wiki/Troubleshooting">recovery instructions</a> first. The standard web Install button targets upstream Felucca. To select this custom file, use the included Felucca USB-MIDI installer.</p>
+<ol><li>Extract this folder. Close Ableton and any application using the FM-1 MIDI port. Use a reliable USB data cable and stable power. Disconnect other MIDI gear.</li>
+<li>With Python 3 installed, open PowerShell in the extracted folder. These commands prepare the installer and query the connected model.</li></ol>
+<pre>python -m pip install mido python-rtmidi
+python tools/fm1_install.py --info</pre>
+<p>Continue only if the reported device is your FM-1 and you have backed up your work. Keep the firmware beside this guide. Check its SHA-256 against the value below.</p>
+<pre>Get-FileHash .\Wing-Grease-02-rc1.fwsc -Algorithm SHA256
+python tools/fm1_install.py Wing-Grease-02-rc1.fwsc</pre>
+<p>Verify the device and package at the installer’s prompt. Leave the FM-1 connected until writing and restart finish. Stop on any model or package mismatch. If the update fails, use the linked troubleshooting guide. The inherited splash or USB name may still say Felucca. WING GREASE appears on the performance screen.</p>
+<aside><small>FM-1_67492102 &nbsp; / &nbsp; 610,094 bytes &nbsp; / &nbsp; SHA-256<br>df914f40819a1259175523d15748567c322741e82d57616b7cbae90f36d9252b</small></aside>
+<footer>WING GREASE 02 RC1 • December 2026 • Independent experimental firmware based on <a href="https://github.com/hugelton/Felucca/tree/a53ecf428c29c780108fd70a31b71a32a6b5c313">Felucca 1.6.1</a> by Leo Kuroshita, Hügelton Instruments. GPL-3.0-only with third-party notices included. See BUILD-AND-TEST.txt for verification and limits. Reference videos include <a href="https://www.youtube.com/watch?v=jfuoEBIUsEE">NatLife Sounds’ FM-1 control tutorial</a> and the <a href="https://www.youtube.com/watch?v=vEG8YUr6ao4">Felucca walkthrough</a>.</footer>
+</main></html>

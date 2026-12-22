@@ -1,0 +1,10 @@
+{
+  "what": "A gutter-punk riff machine for the FM-1. Play three strings through a blown amp, blend in six synth voices and punch in live drum breaks with REC. A fried wing sprints for the city limits across 18 patches and 40 controls.",
+  "author": "Adaquariums",
+  "kinds": [
+    "groove"
+  ],
+  "image": "screens/p9.png",
+  "color": "#FF5128",
+  "sounds": "CC0: Versilian Studios VCSL and VSCO-2 Community Edition (see ATTRIBUTION.txt). Original synthesized riffs, drums and demo by Adaquariums."
+}
