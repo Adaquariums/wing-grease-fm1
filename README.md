@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Adaquariums/wing-grease-fm1/raw/refs/heads/main/Wing-Grease-02-rc1.fwsc"><strong>Download RC1 (.fwsc)</strong></a> &nbsp; / &nbsp;
   <a href="#get-out-of-the-yard"><strong>Play guide</strong></a> &nbsp; / &nbsp;
   <a href="HARDWARE.md"><strong>Hardware checklist</strong></a> &nbsp; / &nbsp;
   <a href="CONTROLS.md">Knob map</a> &nbsp; / &nbsp;
@@ -51,9 +52,11 @@ WING GREASE turns the FM-1 into a gutter-punk riff machine. Run three modeled st
 
 **TONE** &nbsp; Press EDIT twice from HOME. K1 picks dub bass, bells, acid, organ, electric piano or ring modulation. K2 blends the voice with the strings. K3 changes its character. K4 sends it to chorus.
 
-## Build RC1
+## Download RC1
 
-**Source preview.** Firmware and audio downloads are pending. The simulator screenshots and GIF above show the performance interface. To compile RC1 from the included headers, follow [the build notes](BUILD-AND-TEST.txt). The preset guide below includes the time offsets for the forthcoming demo.
+[**Wing-Grease-02-rc1.fwsc**](https://github.com/Adaquariums/wing-grease-fm1/raw/refs/heads/main/Wing-Grease-02-rc1.fwsc) · M-VAVE FM-1 only · 610,094 bytes
+
+**Hardware untested.** Back up your FM-1 and read the [hardware checklist](HARDWARE.md) and [recovery notes](#compatibility-and-recovery) before installing. Verify the SHA-256 below. For the installer and offline guide, [download the source ZIP](https://github.com/Adaquariums/wing-grease-fm1/archive/refs/heads/main.zip), extract it and open **START-HERE.html**. The demo audio is still pending.
 
 [Controls](CONTROLS.md) · [Build notes](BUILD-AND-TEST.txt) · [Report a hardware test](https://github.com/Adaquariums/wing-grease-fm1/issues/new)
 
